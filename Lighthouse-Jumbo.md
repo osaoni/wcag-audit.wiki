@@ -21,6 +21,8 @@ Slechte dingen:
 
 Handmatige tests
 
+Test met Keyboard (tab) werkt!
+Screenreader doet het niet op mijn laptop :(
 
 
 
